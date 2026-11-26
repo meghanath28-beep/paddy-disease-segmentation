@@ -1,0 +1,22 @@
+{
+  "pixel_accuracy": 0.9647,
+  "mean_iou": 0.8019,
+  "mean_dice": 0.8811,
+  "per_class": {
+    "Background": {
+      "iou": 0.8468,
+      "dice": 0.917
+    },
+    "Healthy Leaf": {
+      "iou": 0.9689,
+      "dice": 0.9842
+    },
+    "Diseased Lesion": {
+      "iou": 0.59,
+      "dice": 0.7421
+    }
+  },
+  "epochs_ran": 22,
+  "train_samples": 366,
+  "val_samples": 92
+}

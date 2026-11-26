@@ -1,0 +1,51 @@
+{
+  "val_accuracy": 0.8478,
+  "macro_f1": 0.8583,
+  "weighted_f1": 0.8484,
+  "per_class": {
+    "Bacterial Leaf Blight": {
+      "precision": 0.7273,
+      "recall": 0.6667,
+      "f1": 0.6957,
+      "support": 12
+    },
+    "Healthy Rice Leaf": {
+      "precision": 0.8947,
+      "recall": 0.85,
+      "f1": 0.8718,
+      "support": 20
+    },
+    "Leaf Blast": {
+      "precision": 0.6667,
+      "recall": 0.8333,
+      "f1": 0.7407,
+      "support": 12
+    },
+    "Leaf smut": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 8
+    },
+    "Rice Hispa": {
+      "precision": 0.9412,
+      "recall": 0.9412,
+      "f1": 0.9412,
+      "support": 17
+    },
+    "brown spot": {
+      "precision": 0.7857,
+      "recall": 0.7333,
+      "f1": 0.7586,
+      "support": 15
+    },
+    "tungro": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 8
+    }
+  },
+  "train_samples": 366,
+  "val_samples": 92
+}

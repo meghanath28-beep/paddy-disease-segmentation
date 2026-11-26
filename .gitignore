@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Caches & Temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mplcache/
+.keras_cache/
+
+# Large raw training images (keep sample previews & manifest)
+data/raw/
+data/masks/
+
+# OS files
+Thumbs.db
+.DS_Store
